@@ -63,20 +63,30 @@ TBD
 # Software
 ## Subsystems
 TBD
+
 ## Commands
 TBD
 
 # Mechanical
+* For each, identify raw materials needed, estimate weight
 ## Drive base dimension and welding plan
-## Game Element 1 dimension and welding or assembly plan
-## Game Element 2 dimension and welding or assembly plan
-## Game Element ... dimension and welding or assembly plan
-* Identify raw materials needed, estimate weight
+TBD
+
+## Drive Train dimension and welding or assembly plan
+TBD
+
+## Lift dimension and welding or assembly plan
+TBD
+
+## Key dimension and welding or assembly plan
+TBD
 
 # Control Systems
 ## Control Signals and Power Map Table
-* RoboRio interfaces to Motocontrollers and sensors
-* Power Distribution Panel position 
+* Include RobotBuilder wiring.html file or equivalent 
+  * RoboRio interfaces to motor controllers and sensors
+* Location of Battery, Power Distribution Panel and motor controllers, switch, light, radio, compressor, and sensor positions on Robot
+TBD
 
 ## Signals Schematic
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/SignalSchematic.jpg)
