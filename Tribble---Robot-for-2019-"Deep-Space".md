@@ -47,20 +47,24 @@ Combination of Alternative 1 and Alternative 2
 ## Scale Drawing Top View
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingTopView.png)
 
-## Game Element 1 Design
+## Drive Train Design
+TBD
 
+## Key Design
+TBD
 
-## Game Element 2 Design
-
-
-## Game Element ... Design
+## Lift Design
+TBD
 
 # Operator Interface
 ## Mapping of Functions to operator Console buttons and Joystick
+TBD
 
 # Software
 ## Subsystems
+TBD
 ## Commands
+TBD
 
 # Mechanical
 ## Drive base dimension and welding plan
@@ -75,10 +79,17 @@ Combination of Alternative 1 and Alternative 2
 * Power Distribution Panel position 
 
 ## Signals Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/SignalSchematic.jpg)
 
 ## Power Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PowerSchematic.jpg)
 
 ## Pneumatic Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PneumaticSchematic.jpg)
 
 # Robot Ready for Competition 
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/Tribble.png)
+
 * Robot Name, BOM, and Pictures!
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/rankings%20by%20round.png)
+
