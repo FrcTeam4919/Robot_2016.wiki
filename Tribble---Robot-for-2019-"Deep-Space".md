@@ -1,16 +1,18 @@
 # Game Analysis
 Saturday January 5th schedule (6:00am to 5:00pm) for Leodroids went to Kearny High School for Kick-Off video and to receive Kit of Parts for selected students. After the video, students at Kearny High School picked up the Kit of Parts and then returned to LCHS. Students at LCHS helped by setting up the room with about eight tables and chairs and assist with preparing getting the manual printed and distributed to the tables. Once all the students were back at LCHS, we discussed the video and then broke up in to groups to break down the manual for the rest of the day and started to discuss options.
 
-![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/GameStrategies.png)
-
 ## Game Decomposition - Define Requirements
 * Describe Game Strategies - offensive, defensive
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/GameStrategies.png)
 * Describe Strategies for scoring points and ranking points
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PointStrategy.jpg)
 * Rank strategy options/choices - how Team Ronin wants to play the game
 
 ## Function Breakdown - Define Use Cases
 * Verbs: What will the Robot, Human Players, and Operators do? Include autonomous and teleop.
-* Also describe how challenging to implmenet: Green - easy, black - medium, red - hard
+* Also describe how challenging to implement: Green - easy, black - medium, red - hard
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/FunctionBreakdown.png)
+
 
 # Alternative Designs Brainstorming
 * Remember one of the first critical items to figure out is the type of drive train. 
@@ -20,22 +22,37 @@ Saturday January 5th schedule (6:00am to 5:00pm) for Leodroids went to Kearny Hi
 ## Alternative 1
 * include drawings of top side and front views.
 * Describe the drive, game elements and how they work in the use cases to meet the requirements.
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign1.png)
 
 ## Alternative 2
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign2.png)
 
 ## Alternative 3
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign3.png)
 
 ## Alternative 4
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign4.png)
 
 # Final Design
 # Description
-* Narative description of design (drivetrain, game elements, motors, pneumatics, operator interface)
+* Narrative description of design (drivetrain, game elements, motors, pneumatics, operator interface)
+Combination of Alternative 1 and Alternative 2 
 
 ## Scale Drawing Front View
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingFrontView.png)
+
 ## Scale Drawing Side View
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingSideView.png)
+
 ## Scale Drawing Top View
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingTopView.png)
+
 ## Game Element 1 Design
+
+
 ## Game Element 2 Design
+
+
 ## Game Element ... Design
 
 # Operator Interface
