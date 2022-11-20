@@ -85,6 +85,9 @@ TBD
 ## Control Signals and Power Map Table
 * Include RobotBuilder wiring.html file or equivalent 
   * RoboRio interfaces to motor controllers and sensors
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ControlSignalsMap.png)
+
+## Robot Integration
 * Location of Battery, Power Distribution Panel and motor controllers, switch, light, radio, compressor, and sensor positions on Robot
 TBD
 
